@@ -18,7 +18,7 @@ Additions and subtractions have overflow.
 Test this example:
 
 
-        byte add(byte a, byte b){
+    byte add(byte a, byte b){
 		return (a+b) as byte;
 	}
 	byte sub(byte a, byte b){
