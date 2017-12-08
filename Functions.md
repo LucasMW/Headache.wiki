@@ -12,9 +12,9 @@ type name (parameters)
 
 examples:
 
-   void func();
-   short pow(short x, short y);
-   byte opposite(byte a);
+    void func();
+    short pow(short x, short y);
+    byte opposite(byte a);
 
 **void** means no type, and in this case, means the function func has no return.
 
@@ -47,9 +47,12 @@ The return must contain the expression that contains the result of its execution
 
 Headache requires that a function that has return must have its return as the last command of the function
 
-##Calling functions
 
-  name(arguments);
+## Calling functions
+
+  
+name(arguments);
+
 
 it will result in an expression which contains the result of the function
 
