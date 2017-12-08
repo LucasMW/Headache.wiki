@@ -9,12 +9,13 @@ if clause:
 
 if else clause:
 
-   if(condition) {
+
+    if(condition) {
      //do something
-   }
-   else {
+    }
+    else {
      //do something else
-   }
+    }
 
 
 while clause:
@@ -33,11 +34,11 @@ for clause:
 
 while and for are used to make loops. an example:
 
- //counting until overflow
-    byte b;
-    for(b=1;b;b++) {
-      @b;@"\n";
-    } 
+     //counting until overflow
+     byte b;
+     for(b=1;b;b++) {
+       @b;@"\n";
+     } 
 
 
 Note that the code above its equivalent to this
@@ -48,7 +49,11 @@ Note that the code above its equivalent to this
      @b;@"\n";
      b++;
     }
-Note that if b++ line is removed,
+Note that if command
+
+    b++ 
+
+is removed,
 
 the loop would be stuck because b would always result 1,
 
