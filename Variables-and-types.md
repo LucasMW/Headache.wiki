@@ -45,12 +45,6 @@ variables are assigned with values of their type:
     x = 257;
     y = 5+y;
 
-variables of type char can be assigned with ints and vice versa:
-
-    int x,y;
-    char c;
-    x = c;
-    c = y;
 
 
 
