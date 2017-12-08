@@ -1,60 +1,63 @@
-# Flow Control
+# Functions
 
-if clause:
+Functions Have a three things:
+ 
+* name 
+* return type
+* parameters
 
-    if(condition) {
-     //do something if condition is true
-    }
+And are declared like this:
 
-if else clause:
+type name (parameters)
 
-    if(condition) {
-     //do something
-    }
-    else {
-     //do something else
-    }
+examples:
 
-while clause:
+   void func();
+   short pow(short x, short y);
+   byte opposite(byte a);
 
-    while(condition) {
-     //do something
+**void** means no type, and in this case, means the function func has no return.
+
+functions need to be associated to a block of code, i.e. its **definition**
+
+In Headache functions are defined like this:
+
+     void hello() {
+      @"Hello!\n";
+     }
      
-    }
-
-for clause:
-
-    for(exp; condition; expIncrement) {
-     //do something
+     byte opposite(byte a) {
+      return 255-a;
+     }
      
-    }
-
-
-while and for are used to make loops.
-an example:
-
-     //counting until overflow
-     byte b;
-
-     for(b=1;b;b++) {
-      @b;@"\n";
-     } 
-
-
-Note that the code above its equivalent to this
-
-     byte b;
-     b=1;
-     while(b) {
-      @b;@"\n";
-      b++;
+     short pow(short x, short y){
+        short r,z;
+        r=1;
+        z = y;
+        while(z){
+            r = r*x;
+            z--;
+        }
+        return r;
      }
 
-Note that if b++ line is removed, 
+Note that the void function has no return, like its supposed.
 
-the loop would be stuck because b would always result 1, 
+The return must contain the expression that contains the result of its execution.
 
-thus resulting into an infinite loop. 
+Headache requires that a function that has return must have its return as the last command of the function
+
+##Calling functions
+
+  name(arguments);
+
+it will result in an expression which contains the result of the function
+
+    result = pow(base,exponent);
+    
+    @"The opposite of "; @a; " is "; @opposite(a);
 
 
+
+ 
 
