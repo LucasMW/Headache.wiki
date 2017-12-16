@@ -8,7 +8,10 @@ HAC will show your the path were it was installed. ($HOME/.Headache/)
 
 Just put ($HOME/.Headache/) in your PATH variable.
 
-Then, it can be called as hac from every directory.
+Then, it can be called from every directory as: 
+     
+     hac 
+
 
 #### Note: 
 
