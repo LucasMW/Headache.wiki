@@ -6,5 +6,5 @@ It's compiler, hac, is capable of transpiling headache programs into brainfuck. 
 
 Headache is also bundled with a custom brainfuck interpreter that includes extra features useful for debugging
 
-Headache is also bundled with an expander program. This program can transform 8bit brainfuck programs into 16 bit programs, 32 bit programs and so on.
+Headache is also bundled with an expander program. This program can transform 8 bit brainfuck programs into 16 bit programs, 32 bit programs and so on.
 
