@@ -19,6 +19,12 @@ $ ./hac file.ha
 
 It outputs to a.bf as default
 
+If you wish to install hac, simple do
+
+$ make install
+
+and put the Headache directory in your $PATH
+
 $ make test
 
 If all tests were ok, it should be ok
