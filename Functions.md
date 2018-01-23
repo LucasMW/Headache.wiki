@@ -27,7 +27,7 @@ In Headache functions are defined like this:
      }
      
      byte opposite(byte a) {
-      return 255-a;
+      return -a;
      }
      
      short pow(short x, short y){
