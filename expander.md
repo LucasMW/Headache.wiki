@@ -1,4 +1,4 @@
-### Expander
+# Expander
 Expander is a program designed to execute bitwidth expansion in brainfuck programs. Using bitwidth expansion one can transform 8 bit brainfuck programs into 16 bit and 32 bit ones. Bitwidth expansion emulates higher bits in 8 bit brainfuck interpreters. This is achieved by applying transforms into each instruction making a longer sequence. 
 
 By using this technique, Headache implements 16 bit and 32 bit integers (shorts e ints).
