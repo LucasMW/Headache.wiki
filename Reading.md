@@ -4,10 +4,12 @@ The command **# variable** is used to read from stdin into the variable.
 
 The **#** behaves differently depending on the **type** of variable.
 
-### Note
-Headache is only able to read 8 bit numbers.
+### Limits
+Variable can only read input up to their maximum value.
 
-Reading an input number of more than 8 bits is **undefined behavior**.
+**Bytes** can only read between 0 to 255, **shorts** can go from 0 to 65535 and **ints** can go up to 4294967295. 
+
+Reading an input number of more than variable supports is **undefined behavior**.
 
 ### Example
 
