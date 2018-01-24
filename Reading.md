@@ -7,7 +7,7 @@ The **#** behaves differently depending on the **type** of variable.
 ### Note
 Headache is only able to read 8 bit numbers.
 
-Reading an input number of more than 8 bits is undefined behavior.
+Reading an input number of more than 8 bits is **undefined behavior**.
 
 ### Example
 
