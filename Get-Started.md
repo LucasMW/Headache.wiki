@@ -3,11 +3,11 @@ First you may set the environment:
 
 
 ***
-Get a brainfuck interpreter
+Headache generates brainfuck as output. So you might want to get a brainfuck interpreter.
 
-Headache requires a brainfuck interpreter. 
+But no worries, Headache comes with **BFI** a custom brainfuck interpreter for debugging
 
-A custom brainfuck interpreter is bundled with HAC, but you can get any 8 bit interpreter to run the output code.
+However, you can get any 8 bit interpreter to run the output code.
 
 
 ***
@@ -36,7 +36,7 @@ and test it.
        @"Hello World!\n";
     }
 
-$ hac hello.ha
+$./hac hello.ha
 
 $./bfi a.bf
 
