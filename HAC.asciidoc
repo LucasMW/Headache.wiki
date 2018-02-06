@@ -5,8 +5,26 @@
 
 
 ## Usage:
-     ./hac [-option] file.ha [-O0|-O1]
+     ./hac [-option] file.ha [-O1]
 
 HAC outputs the brainfuck code to a.bf. 
 If the file contains errors, with syntax or semantics HAC will detect it and show an error message.
+
+The options are:
+     -check
+Tells if file.ha has any semantic errors.
+     -syntax
+Tells if file.ha conforms to Headache Syntax
+     -lex
+Process tokens of file.ha
+     -tree
+Outputs file.ha's AST
+
+
+if used like this:
+    ./hac [-option] [-O1]
+
+HAC will read the program from stdin.
+
+
 
