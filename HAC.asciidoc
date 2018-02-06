@@ -1,0 +1,12 @@
+#Headache Compiler
+
+**HAC** (Headache Compiler) is the compiler of the Headache Programming Language
+
+
+
+## Usage:
+     ./hac [-option] file.ha [-O0|-O1]
+
+HAC outputs the brainfuck code to a.bf. 
+If the file contains errors, with syntax or semantics HAC will detect it and show an error message.
+
