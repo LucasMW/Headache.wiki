@@ -12,16 +12,24 @@ If the file contains errors, with syntax or semantics HAC will detect it and sho
 
 The options are:
      -check
+
 Tells if file.ha has any semantic errors.
+
      -syntax
+
 Tells if file.ha conforms to Headache Syntax
+
      -lex
+
 Process tokens of file.ha
+
      -tree
+
 Outputs file.ha's AST
 
 
 if used like this:
+
     ./hac [-option] [-O1]
 
 HAC will read the program from stdin.
