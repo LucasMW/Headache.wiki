@@ -16,6 +16,36 @@ if used like this:
 
 HAC will read the program from stdin.
 
+##Optimization:
+
+The default is -O0.
+
+This line:
+
+    ./hac file.ha
+
+and this one:
+
+    ./hac file.ha -O0
+
+Have the same effect.
+
+When -O1 is supplied, HAC will perform static constant arithmetic.
+
+So code like
+
+    void main() {
+       @1+1+1;
+    }
+
+is converted to
+
+    void main() {
+       @3;
+    }
+
+for example.
+
 ## Options:
 The options are:
      -check
