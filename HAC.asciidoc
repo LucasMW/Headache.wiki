@@ -32,19 +32,20 @@ Have the same effect.
 
 When -O1 is supplied, HAC will perform static constant arithmetic.
 
-So code like
+So having file.ha like this
 
     void main() {
        @1+1+1;
     }
 
-is converted to
+    ./hac file.ha -O1 
+
+will actually compile this:
 
     void main() {
        @3;
     }
 
-for example.
 
 ## Options:
 The options are:
