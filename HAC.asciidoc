@@ -16,6 +16,7 @@ if used like this:
 
 HAC will read the program from stdin.
 
+## Options:
 The options are:
      -check
 
@@ -33,6 +34,7 @@ Process tokens of file.ha
 
 Outputs file.ha's AST
 
+## Version and Help:
 HAC also supports:
 
      HAC --version 
