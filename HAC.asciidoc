@@ -38,7 +38,9 @@ So having file.ha like this
        @1+1+1;
     }
 
-    ./hac file.ha -O1 
+Using: 
+    
+     ./hac file.ha -O1 
 
 will actually compile this:
 
