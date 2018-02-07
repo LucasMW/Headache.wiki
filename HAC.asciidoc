@@ -10,6 +10,12 @@
 HAC outputs the brainfuck code to a.bf. 
 If the file contains errors, with syntax or semantics HAC will detect it and show an error message.
 
+if used like this:
+
+    ./hac [-option] [-O1]
+
+HAC will read the program from stdin.
+
 The options are:
      -check
 
@@ -27,12 +33,15 @@ Process tokens of file.ha
 
 Outputs file.ha's AST
 
+HAC also supports:
 
-if used like this:
+     HAC --version 
+and 
+     HAC --help
 
-    ./hac [-option] [-O1]
+for user's convenience
 
-HAC will read the program from stdin.
+
 
 
 
