@@ -71,11 +71,11 @@ Outputs file.ha's AST
 ## Version and Help:
 HAC also supports:
 
-     HAC --version 
+     ./hac --version 
 
 and 
 
-     HAC --help
+     ./hac --help
 
 for user convenience
 
