@@ -36,10 +36,12 @@ Outputs file.ha's AST
 HAC also supports:
 
      HAC --version 
+
 and 
+
      HAC --help
 
-for user's convenience
+for user convenience
 
 
 
