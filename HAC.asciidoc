@@ -16,7 +16,8 @@ if used like this:
 
 HAC will read the program from stdin.
 
-##Optimization:
+
+## Optimization:
 
 The default is -O0.
 
