@@ -1,4 +1,4 @@
-#Headache Compiler
+# Headache Compiler
 
 **HAC** (Headache Compiler) is the compiler of the Headache Programming Language
 
