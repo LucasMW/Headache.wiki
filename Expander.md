@@ -5,7 +5,7 @@ By using this technique, Headache implements 16 bit and 32 bit integers (shorts 
 
 ## Usage
      
-     ./expander sourcepath [mode]: 
+     ./expander sourcepath [mode] 
 Receives the path of brainfuck file through paramater
 
      ./expander -p "source" [mode] 
