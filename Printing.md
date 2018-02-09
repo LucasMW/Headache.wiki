@@ -22,7 +22,7 @@ $ Hello World!
 strings accept the special character \n \t and \\
 * \n is line break
 * \t is tabulation space (tab)
-* \\ will result a normal \
+* \\\ will result a normal \
 
 Printing can always be combined like this:
      
