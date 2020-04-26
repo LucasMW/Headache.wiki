@@ -11,7 +11,7 @@ The **@** behaves differently depending on the **type** of expression
 
 ### Char 
 
-Prints as character; Acts as wrapper of the `.` instruction
+Prints a character; Acts as wrapper of the `.` instruction
 
 
 ### Strings
