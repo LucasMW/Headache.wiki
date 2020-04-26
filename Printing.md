@@ -9,6 +9,11 @@ The **@** behaves differently depending on the **type** of expression
 @a;
 @10;
 
+### Char 
+@a;
+@10;
+Print as a character; Wrapper of the . instruction
+
 
 ### Strings
 @ can print string constants like this:
