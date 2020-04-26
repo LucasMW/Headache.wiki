@@ -10,9 +10,8 @@ The **@** behaves differently depending on the **type** of expression
 @10;
 
 ### Char 
-@a;
-@10;
-Print as a character; Wrapper of the . instruction
+
+Prints as character; Acts as wrapper of the `.` instruction
 
 
 ### Strings
