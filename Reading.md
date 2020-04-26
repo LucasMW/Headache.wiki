@@ -7,7 +7,9 @@ The **#** behaves differently depending on the **type** of variable.
 ### Limits
 Variable can only read input up to their maximum value.
 
-**Bytes** can only read between 0 to 255, **shorts** can go from 0 to 65535 and **ints** can go up to 4294967295. 
+**Bytes** can only read between 0 to 255, **shorts** can go from 0 to 65535 and **ints** can go up to 4294967295.
+
+Variables of type **char** reads the character as character, in instead of a number;
 
 Reading an input number greater than variable's type supports is **undefined behavior**.
 
