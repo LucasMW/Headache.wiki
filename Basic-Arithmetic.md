@@ -10,7 +10,7 @@ Divisions with zero present special behavior:
 
 Due to 8 bit brainfuck's nature, operations with bytes are much faster than the ones with shorts. 
 
-Headache also presents **++** and **--**, also as it presents **+=** and **-=**. They are not just for convenience, they are natively implemented in bytes.
+Headache also presents **++** and **--**, also as it presents **+=** and **-=**. They are not just for convenience, they are natively implemented in bytes and run much faster.
 
 Additions and subtractions have overflow. 
 
