@@ -15,5 +15,5 @@ Then, it can be called from every directory as:
 
 #### Note: 
 
-This also instals bfi and expander
+This also installs bfi and expander
 
