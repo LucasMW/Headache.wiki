@@ -1,6 +1,6 @@
 # Functions
 
-Functions Have a three things:
+Functions have three things:
  
 * name 
 * return type
