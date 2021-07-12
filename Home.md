@@ -3,7 +3,7 @@ Welcome to the Headache wiki!
 Headache is a programming language which compiles to 8 bit brainfuck.
 
 ## Headache Language
-* [The Headache Language](https://github.com/LucasMW/Headache/wiki/Basic-Arithmetic)
+* [The Headache Language](https://github.com/LucasMW/Headache/wiki/The-Headache-Language)
 * [Variables and types](https://github.com/LucasMW/Headache/wiki/Variables-and-types)
 * [Basic Arithmetic](https://github.com/LucasMW/Headache/wiki/Basic-Arithmetic)
 * [Flow Control](https://github.com/LucasMW/Headache/wiki/Flow-Control)
